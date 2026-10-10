@@ -1,0 +1,7 @@
+{
+  "schemaVersion":1,"timezone":"Europe/Rome",
+  "events":[
+    {"id":"2026-10-12-spiderman","revision":1,"expectedVersion":0,"confirmed":true,"title":"Marvel’s Spider-Man · live","date":"2026-10-12","time":"13:30","status":"scheduled","showId":"show-spiderman","description":"Live confermata da Riccardo per lunedì 12 ottobre dalle 13:30."},
+    {"id":"2026-10-15-valhalla","revision":1,"expectedVersion":0,"confirmed":true,"title":"Assassin’s Creed Valhalla · live","date":"2026-10-15","time":"14:00","status":"scheduled","showId":"show-valhalla","description":"Live confermata da Riccardo per giovedì 15 ottobre dalle 14:00."}
+  ]
+}
