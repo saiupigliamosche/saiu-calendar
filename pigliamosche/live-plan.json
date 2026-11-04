@@ -85,6 +85,29 @@
       "status": "scheduled",
       "showId": "show-valhalla",
       "description": "Unica live rimanente della settimana, confermata da Riccardo: giovedì 5 novembre alle 14:00."
+    },
+    {
+      "id": "2026-11-10-miles-morales",
+      "revision": 1,
+      "expectedVersion": 0,
+      "confirmed": true,
+      "title": "Marvel’s Spider-Man: Miles Morales · live",
+      "date": "2026-11-10",
+      "time": "14:00",
+      "status": "scheduled",
+      "description": "Live confermata da Riccardo per martedì 10 novembre dalle 14:00."
+    },
+    {
+      "id": "2026-11-12-valhalla",
+      "revision": 1,
+      "expectedVersion": 0,
+      "confirmed": true,
+      "title": "Assassin’s Creed Valhalla · live",
+      "date": "2026-11-12",
+      "time": "14:00",
+      "status": "scheduled",
+      "showId": "show-valhalla",
+      "description": "Live confermata da Riccardo per giovedì 12 novembre dalle 14:00."
     }
   ]
 }
