@@ -190,6 +190,18 @@
       "status": "scheduled",
       "showId": "show-valhalla",
       "description": "Live confermata da Riccardo per giovedì 3 dicembre dalle 14:00."
+    },
+    {
+      "id": "2026-12-10-valhalla",
+      "revision": 1,
+      "expectedVersion": 0,
+      "confirmed": true,
+      "title": "Assassin’s Creed Valhalla · live",
+      "date": "2026-12-10",
+      "time": "14:00",
+      "status": "scheduled",
+      "showId": "show-valhalla",
+      "description": "Live confermata da Riccardo per giovedì 10 dicembre alle 14:00."
     }
   ]
 }
