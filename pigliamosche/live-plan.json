@@ -202,6 +202,30 @@
       "status": "scheduled",
       "showId": "show-valhalla",
       "description": "Live confermata da Riccardo per giovedì 10 dicembre alle 14:00."
+    },
+    {
+      "id": "2026-12-21-valhalla",
+      "revision": 1,
+      "expectedVersion": 0,
+      "confirmed": true,
+      "title": "Assassin’s Creed Valhalla · live",
+      "date": "2026-12-21",
+      "time": "14:00",
+      "status": "scheduled",
+      "showId": "show-valhalla",
+      "description": "Live confermata da Riccardo per lunedì 21 dicembre dalle 14:00 circa."
+    },
+    {
+      "id": "2026-12-22-spiderman2",
+      "revision": 1,
+      "expectedVersion": 0,
+      "confirmed": true,
+      "title": "Marvel’s Spider-Man 2 · live",
+      "date": "2026-12-22",
+      "time": "14:00",
+      "status": "scheduled",
+      "showId": "show-spiderman",
+      "description": "Live confermata da Riccardo per martedì 22 dicembre dalle 14:00 circa."
     }
   ]
 }
